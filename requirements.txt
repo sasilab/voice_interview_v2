@@ -4,3 +4,10 @@ python-dotenv
 PyMuPDF
 groq
 gTTS
+streamlit-webrtc
+numpy>=1.26,<2.0
+soundfile>=0.12
+scipy>=1.11,<2.0
+pydub
+av
+pyttsx3
